@@ -1,2 +1,2 @@
 # curso-git-turma-58-toti
-practica de vacionamiento do git.
+practica de vercionamiento do git.
